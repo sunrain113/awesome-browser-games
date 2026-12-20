@@ -17,6 +17,7 @@ All you need is a browser. Just click and play these games without any distracti
 - [Arrow Puzzle](https://arrowpuzzle.app/) - `Puzzle` `Logic` `Casual` - Trace curved paths and clear every arrow in the right order.
 - [CheckersClub](https://checkersclub.com/bots) - `Board` `Strategy` `Turn-Based` - Play draughts against the computer.
 - [Continuum](https://www.scalargame.com/continuum) - `Puzzle` `Estimation` `Daily` - Drag countries into place on a hidden scale like population or area.
+- [CrowdGuess](https://minigamedaily.com/) - `Trivia` `Daily` - Predict the most common survey answer in 20s (daily & 1,004-prompt endless + 2P Mind Meld).
 - [Crowd Pick](https://noillirk.best/#practice) - `Trivia` `Casual` - Guess the most popular answer in seven untimed prompts.
 - [DailyPlay Sudoku](https://dailyplay.com/play/sudoku) - `Puzzle` `Logic` `Daily` - Classic 9x9 Sudoku with one new grid a day, the same for everyone.
 - [EraGuessr](https://eraguessr.ai/play/daily) - `History` `Geography` `Daily` - Guess a panorama's place and year.
@@ -28,7 +29,6 @@ All you need is a browser. Just click and play these games without any distracti
 - [Hangman](https://cv.cm/en/hangman/) - `Word` `Puzzle` `Casual` - Guess the word in English, Spanish or Indonesian, or set one for a friend.
 - [Higher Lower](https://playhigherlower.com/play) - `Trivia` `Estimation` - Choose a topic and guess which item has the higher value.
 - [Ink Side Down](https://arkai.win/games/ink-side-down/) - `Puzzle` `Logic` `Daily` - Roll a cube whose inked side prints the square beneath it.
-- [Krillion Unlimited Practice Mode](https://minigamedaily.com/krillion-unlimited) - `Trivia` `Daily` - 25s rarity trivia: score rare valid answers.
 - [LemmingsJS](https://lemmingsjs.oklemenz.de/) - `Puzzle` `Strategy` `Real-Time` - Guide lemmings through obstacles to reach an exit.
 - [Lie of Sight](https://lieofsight.com/) - `Puzzle` `Logic` `Daily` - Each say what they saw in a room, and one of them is lying.
 - [Meowdoku](https://playmeowdoku.com) - `Puzzle` `Logic` - Blends Sudoku-style placement with Minesweeper-like deduction.
